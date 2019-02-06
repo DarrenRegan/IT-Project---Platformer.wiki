@@ -19,7 +19,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * **Potential Bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc.
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkey's
 * **Enemie Abilities:** Shoot projectiles
-* **Enemie Drops:** drop currency for player upgrades?
+* **Enemie Drops:** Drop a currency for player upgrades
 
 ### Player
 * **Character Movements:** Double jump, access to movement while in air/jumping, dashing
