@@ -11,7 +11,7 @@ The following repository contains a Unity based 2D Platformer for a third-year p
 ## Project Overview
 The purpose of this project is to create a 2D platformer in unity.
 
-## Idea's for # Implementation
+## Idea's for Implementation
 * Main character based in a forest/jungle theme area. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s)
 * Potential bosses: Different types of Large Birds, Wyvern, Pterodactyl etc.
 * Common Enemies: Small birds, Spiders, Wasps, Monkey's
