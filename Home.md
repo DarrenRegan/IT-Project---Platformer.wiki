@@ -7,19 +7,18 @@
 ## Introduction
 The following repository contains a Unity based 2D Platformer for a third-year project module Professional Practice in IT.
 
-
 ## Project Overview
 The purpose of this project is to create a 2D platformer in unity.
 
 ## Idea's for Implementation
 ### Theme
-* Main character based in a forest/jungle theme area. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s)
+* Main character based in a forest/jungle theme area. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s) | [2nd Example](https://corona-cdn.coronalabs.com/mp2/u10258/product-media/screenshots/pic5abfa4c2e7faf9_-x350_41090195.jpeg)
 
 ### Enemies
 * **Potential Bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc.
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkey's
-* **Enemie Abilities:** Shoot projectiles
-* **Enemie Drops:** Drop a currency for player upgrades
+* **Enemies Abilities:** Shoot projectiles
+* **Enemies Drops:** Drop a currency for player upgrades
 
 ### Player
 * **Character Movements:** Double jump, access to movement while in air/jumping, dashing, slide/jump off walls
@@ -32,10 +31,25 @@ The purpose of this project is to create a 2D platformer in unity.
 * Multiple Levels instead of a single long level
 * Platforms can be Trees + Vines
 * Level design could be easy platform area > medium/hard platform area > boss fight
+* Player currency in hard to reach area's e.g (Multiple wall jumps to reach etc)
 
 ### Sprites
 * Create our own sprites using [Unity](https://docs.unity3d.com/Manual/SpriteCreator.html) and [Photoshop](https://design.tutsplus.com/tutorials/how-to-create-an-animated-pixel-art-sprite-in-adobe-photoshop--cms-20428)
 * Use free available sprites if needed [Example](https://assetstore.unity.com/packages/2d/textures-materials/2d-jungle-collection-free-120657)
-* **Sprites to create:** Player, Enemies, Background + Foreground, tilesets for puzzles
+* **Sprites to create:** Player, Enemies, Background + Foreground, Tile-sets for puzzles
+
+## Development Process
+
+### Week 1-3
+* First learn how to use unity
+* Make basic platformer with free unity development packs
+* Learn how to apply physics to different objects
+* Learn how to code player movement, apply gravity, movement while jumping etc
+* Learn how to introduce projectile weapons (gun, bow, etc)
+* Introduce moving objects that will kill player when touched 
+
+### Week 3-6
+
+### Week 6-9
 
 ## References
