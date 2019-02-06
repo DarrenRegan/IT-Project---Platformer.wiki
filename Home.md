@@ -33,7 +33,7 @@ The purpose of this project is to create a 2D platformer in unity.
 ### Sprites
 * Create our own sprites using [Unity](https://docs.unity3d.com/Manual/SpriteCreator.html) and Photoshop
 * Use free available sprites if needed [Example](https://assetstore.unity.com/packages/2d/textures-materials/2d-jungle-collection-free-120657)
-* **Sprites to create:** 
+* **Sprites to create:** Player, Enemies, Background + Foreground, tilesets for puzzles
 
 
 ## References
