@@ -15,6 +15,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * Main character based in a forest/jungle theme area. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s)
 * **Potential bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc.
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkey's
+* **Enemie Abilities:** Shoot projectiles
 * **Character Movements:** Double jump, access to movement while in air/jumping, dashing
 * **Character Abilities:** Shoot Projectiles(Gun, bow etc) / Melee(Sword, Scimitar etc)
 * **Upgrades:** Double/triple Jump, increase HP/DMG/Move speed modifiers
