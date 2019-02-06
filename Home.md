@@ -11,13 +11,13 @@ The following repository contains a Unity based 2D Platformer for a third-year p
 ## Project Overview
 The purpose of this project is to create a 2D platformer in unity.
 
-## Implementation
+## Idea's for # Implementation
 * Main character based in a forest theme area.
-* Potential bosses: Different types of Large Birds, Wyvern, Pterodactyl.
+* Potential bosses: Different types of Large Birds, Wyvern, Pterodactyl etc.
 * Common Enemies: Small birds, spiders, 
 * Character Movements: Double jump, access to movement while in air, dashing
 * Upgrades: Double/triple Jump, increase HP/DMG/Move speed modifiers
-* Puzzles: Semi-Challenging puzzles with different styles such as I wanna be the Boshy
+* Puzzles: Semi-Challenging puzzles with different styles such as [I Wanna Be The Boshy](https://www.youtube.com/watch?v=tsCCW_N1JEw), [Switch](https://youtu.be/u4gZ4_UN6tU?t=6m57s), [Super Meat Boy](https://youtu.be/A3utfyTca5Y?t=1m57s), [Super Metroid](https://youtu.be/UJPrUcYibL4?t=6m27s)
 * Multiple Levels instead of a single long level
 
 
