@@ -46,6 +46,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * Learn how to code player movement, apply gravity, movement while jumping etc
 * Learn how to introduce projectile weapons (gun, bow, etc)
 * Add moving objects that will kill player when touched 
+* Look into Parralaxing, lighting and Tiling
 
 ### Week 3-6
 * Finish first level of game
