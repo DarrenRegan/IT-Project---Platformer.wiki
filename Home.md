@@ -15,7 +15,8 @@ The purpose of this project is to create a 2D platformer in unity.
 * Main character based in a forest/jungle theme area. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s) | [2nd Example](https://corona-cdn.coronalabs.com/mp2/u10258/product-media/screenshots/pic5abfa4c2e7faf9_-x350_41090195.jpeg)
 
 ### Enemies
-* **Potential Bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc. or a Hydra creature that grows heads as boss fight gets harder. More heads more projectiles etc.
+* **Potential Bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc
+* **Boss** Hydra creature that grows heads as boss fight goes on creating more projectiles for player to dodge
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkeys, Frogs
 * **Enemies Abilities:** Shoot projectiles
 * **Enemies Drops:** Drop a currency for player upgrades
