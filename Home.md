@@ -21,7 +21,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * **Enemies Drops:** Drop a currency for player upgrades
 
 ### Player
-* **Main Character:** A Cassowary
+* **Main Character:** A [Cassowary](https://www.google.com/search?q=cassowary&rlz=1C1CHBF_enIE829IE829&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiD_amV68zgAhWrSxUIHcqTBp0Q_AUIDigB&biw=1745&bih=881)
 * **Character Movements:** Double jump, access to movement while in air/jumping, dashing, slide/jump off walls
 * **Character Abilities:** Shoot Projectiles(Gun, bow, Fruit/Nuts/Eggs) / Melee Attacks
 * **Upgrades:** Double/triple Jump, increase HP/DMG/Move speed modifiers
