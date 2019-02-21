@@ -18,7 +18,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * **Potential Bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc
 * **Boss** [Hydra](https://assetstorev1-prd-cdn.unity3d.com/key-image/bcfc0932-2310-4334-9031-54f4390e41db.jpg) creature that grows heads as boss fight goes on creating more projectiles for player to dodge
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkeys, Frogs
-* **Enemies Abilities:** Shoot projectiles
+* **Enemies Abilities:** Shoot projectiles (Fruit, Eggs, Nuts, Bee stingers)
 * **Enemies Drops:** Drop a currency for player upgrades
 
 ### Player
@@ -55,7 +55,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * Learn how to introduce projectile weapons (gun, bow, etc)
 * Add moving objects that will kill player when touched 
 * Look into Parralaxing, lighting and Tiling
-* 
+* Add GameMaster for stuff like HP/DMG etc
 
 ### Week 3-6
 * Finish first level of game
