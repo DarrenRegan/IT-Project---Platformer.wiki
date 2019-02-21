@@ -23,7 +23,7 @@ The purpose of this project is to create a 2D platformer in unity.
 ### Player
 * **Main Character:** A Cassowary
 * **Character Movements:** Double jump, access to movement while in air/jumping, dashing, slide/jump off walls
-* **Character Abilities:** Shoot Projectiles(Gun, bow etc) / Melee(Sword, Scimitar etc)
+* **Character Abilities:** Shoot Projectiles(Gun, bow, Fruit/Nuts/Eggs) / Melee Attacks
 * **Upgrades:** Double/triple Jump, increase HP/DMG/Move speed modifiers
 * **Upgrades:** Different projectile weapons e.g (Shoot +2 projectiles) (+ inc proj speed) (-dec projspeed + inc proj damage)
 
@@ -33,11 +33,17 @@ The purpose of this project is to create a 2D platformer in unity.
 * Platforms can be Trees + Vines
 * Level design could be easy platform area > medium/hard platform area > boss fight
 * Player currency in hard to reach area's e.g (Multiple wall jumps to reach etc)
+* Parralaxing with a darkground and lighting to add additional depth to levels
+* Static Levels and maybe generated rooms with tiling if we have time to complete it
+* Game should be hard but not impossible to the point where its not fun.
 
 ### Sprites
 * Create our own sprites using [Unity](https://docs.unity3d.com/Manual/SpriteCreator.html) and [Photoshop](https://design.tutsplus.com/tutorials/how-to-create-an-animated-pixel-art-sprite-in-adobe-photoshop--cms-20428)
 * Use free available sprites if needed [Example](https://assetstore.unity.com/packages/2d/textures-materials/2d-jungle-collection-free-120657)
 * **Sprites to create:** Player, Enemies, Background + Foreground, Tile-sets for puzzles
+* **Main Character:** Main Sprite should be a Cassowary, with a fairly large body with a recognizable head.
+* Animate Sprites in Unity using the animator + animation tool.
+* Animate Idle + Walk/Run + Jump with a animationController + playerIdle, playerWalk, playerJump animations
 
 ## Development Process
 
@@ -48,11 +54,13 @@ The purpose of this project is to create a 2D platformer in unity.
 * Learn how to introduce projectile weapons (gun, bow, etc)
 * Add moving objects that will kill player when touched 
 * Look into Parralaxing, lighting and Tiling
+* 
 
 ### Week 3-6
 * Finish first level of game
 * Add Enemies with A.I etc
 * Complete sprites
+* Animated Main Character with Idle, walk/run and Jump
 
 ### Week 6-10
 * Add Upgrade Stats + weapons
