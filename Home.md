@@ -16,7 +16,7 @@ The purpose of this project is to create a 2D platformer in unity.
 
 ### Enemies
 * **Potential Bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc
-* **Boss** Hydra creature that grows heads as boss fight goes on creating more projectiles for player to dodge
+* **Boss** [Hydra](https://assetstorev1-prd-cdn.unity3d.com/key-image/bcfc0932-2310-4334-9031-54f4390e41db.jpg) creature that grows heads as boss fight goes on creating more projectiles for player to dodge
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkeys, Frogs
 * **Enemies Abilities:** Shoot projectiles
 * **Enemies Drops:** Drop a currency for player upgrades
