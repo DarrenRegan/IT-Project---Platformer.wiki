@@ -48,7 +48,7 @@ The purpose of this project is to create a 2D platformer in unity.
 
 ## Development Process
 
-### Week 1-3
+### Sprint 1
 * Learn basics of Unity by making a simple platformer with free unity development packs
 * Learn how to apply physics to different objects
 * Learn how to code player movement, apply gravity, movement while jumping etc
@@ -57,13 +57,13 @@ The purpose of this project is to create a 2D platformer in unity.
 * Look into Parralaxing, lighting and Tiling
 * Add GameMaster for stuff like HP/DMG etc
 
-### Week 3-6
+### Sprint 2
 * Finish first level of game
 * Add Enemies with A.I etc
 * Complete sprites
 * Animated Main Character with Idle, walk/run and Jump
 
-### Week 6-10
+### Sprint 3
 * Add Upgrade Stats + weapons
 * Add 2nd/3rd Level + Boss Room
 * Add additional features
