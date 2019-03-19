@@ -20,6 +20,8 @@ The purpose of this project is to create a 2D platformer in unity.
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkeys, Frogs
 * **Enemies Abilities:** Shoot projectiles (Fruit, Eggs, Nuts, Bee stingers)
 * **Enemies Drops:** Drop a currency for player upgrades
+* **Enemies AI** A * Pathfinding https://arongranberg.com/astar/docs/
+
 
 ### Player
 * **Main Character:** A [Cassowary](https://www.google.com/search?q=cassowary&rlz=1C1CHBF_enIE829IE829&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiD_amV68zgAhWrSxUIHcqTBp0Q_AUIDigB&biw=1745&bih=881)
