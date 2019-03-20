@@ -48,6 +48,16 @@ The purpose of this project is to create a 2D platformer in unity.
 * Animate Sprites in Unity using the animator + animation tool.
 * Animate Idle + Walk/Run + Jump with a animationController + playerIdle, playerWalk, playerJump animations
 
+## A * Pathfinding
+*
+*
+*
+*
+*
+*
+
+
+
 ## Development Process
 
 ### Sprint 1
