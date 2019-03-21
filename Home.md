@@ -49,7 +49,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * Animate Idle + Walk/Run + Jump with a animationController + playerIdle, playerWalk, playerJump animations
 
 ## A * Pathfinding
-*
+* https://www.arongranberg.com/astar/docs/getstarted.php
 *
 *
 *
