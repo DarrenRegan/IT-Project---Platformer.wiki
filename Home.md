@@ -50,7 +50,7 @@ The purpose of this project is to create a 2D platformer in unity.
 
 ## A * Pathfinding
 * https://www.arongranberg.com/astar/docs/getstarted.php
-*
+* Uses a graph with user determined nodes to find closest path to target
 *
 *
 *
