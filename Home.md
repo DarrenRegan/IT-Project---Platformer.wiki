@@ -50,9 +50,13 @@ The purpose of this project is to create a 2D platformer in unity.
 
 ## A * Pathfinding
 * https://www.arongranberg.com/astar/docs/getstarted.php
+* Is a computer algorithm that is widely used in pathfinding and graph traversal
 * Uses a graph with user determined nodes to find closest path to target
-*
-*
+* Used due to good performance and accuarcy
+
+![Example GIF of pathfinding](https://upload.wikimedia.org/wikipedia/commons/5/5d/Astar_progress_animation.gif)
+
+
 *
 *
 
