@@ -53,12 +53,30 @@ The purpose of this project is to create a 2D platformer in unity.
 * Is a computer algorithm that is widely used in pathfinding and graph traversal
 * Uses a graph with user determined nodes to find closest path to target
 * Used due to good performance and accuarcy
+* Was developed in 1968 to combine heuristic approaches like Greedy Best-First-Search and formal approaches like Dijsktra’s Algorithm
+* Using a combination of both A* can guarantee the shortest path to the target
+
+**Example of how the algorithm will determine the most efficient path to the target**
 
 ![Example GIF of pathfinding](https://upload.wikimedia.org/wikipedia/commons/5/5d/Astar_progress_animation.gif)
 
+**Another example of paths but each node traveled is given a value**
 
-*
-*
+![Pathfinding Algorithm](https://koenig-media.raywenderlich.com/uploads/2011/09/Cat-Maze_G.jpg)
+
+### Difference between a Greedy Best-First-Search and A *
+
+**Greedy Search**
+
+![Greedy Search](http://theory.stanford.edu/~amitp/game-programming/a-star/best-first-search-trap.png)
+
+* Greedy Search here does less work but its path is clearly not as good as A * Pathfinding
+
+**A Pathfinding**
+
+![A * ](http://theory.stanford.edu/~amitp/game-programming/a-star/dijkstra-trap.png)
+
+* Here you can see the path from A* is much better then the Greedy Search
 
 
 
