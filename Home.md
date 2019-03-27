@@ -78,7 +78,11 @@ The purpose of this project is to create a 2D platformer in unity.
 
 * Here you can see the path from A* is much better then the Greedy Search
 
-
+## TextMash Pro
+*
+*
+*
+*
 
 ## Development Process
 
