@@ -107,3 +107,5 @@ The purpose of this project is to create a 2D platformer in unity.
 * Add additional features
 
 ## References
+* [A* Pathfinding Starting Tutorial](https://www.arongranberg.com/astar/docs/getstarted.php)
+* [TextMash Pro Manual](https://docs.unity3d.com/Packages/com.unity.textmeshpro@1.3/manual/index.html)
