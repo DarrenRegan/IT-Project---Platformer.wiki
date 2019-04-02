@@ -89,6 +89,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * Following that you can attach the image to a canvas and apply settings such as scale with canvas using a Rect Transform Option
 * Similar to the health bar i create a text element and attach it to the canvas for scaling
 * Create a script called Status to control the canvas when enemy or player is hit
+* Edit enemy script to allow changes to current and max hp. Using Mathf.Clamp to with values 0, to maxHealth to prevent negative numbers for HP
  
 ## Development Process
 
