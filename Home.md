@@ -84,6 +84,11 @@ The purpose of this project is to create a 2D platformer in unity.
 *
 *
 
+## Player + Enemy UI
+* Use Unity's UI options to create a image that i made into a health bar
+* Following that you can attach the image to a canvas and apply settings such as scale with canvas using a Rect Transform Option
+* Similar to the health bar i create a text element and attach it to the canvas for scaling.
+ 
 ## Development Process
 
 ### Sprint 1
