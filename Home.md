@@ -90,6 +90,11 @@ The purpose of this project is to create a 2D platformer in unity.
 * Similar to the health bar i create a text element and attach it to the canvas for scaling
 * Create a script called Status to control the canvas when enemy or player is hit
 * Edit enemy script to allow changes to current and max hp. Using Mathf.Clamp to with values 0, to maxHealth to prevent negative numbers for HP
+* Added more options to edit health in enemy script
+* Added HP bar to enemies that decreases in size when hit
+* Added a Header for HP Bar decrease to make it optional as some enemies won't need hp bars to decrease due to some being oneshot
+
+
  
 ## Development Process
 
