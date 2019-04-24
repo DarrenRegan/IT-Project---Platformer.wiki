@@ -121,3 +121,5 @@ The purpose of this project is to create a 2D platformer in unity.
 ## References
 * [A* Pathfinding Starting Tutorial](https://www.arongranberg.com/astar/docs/getstarted.php)
 * [TextMash Pro Manual](https://docs.unity3d.com/Packages/com.unity.textmeshpro@1.3/manual/index.html)
+* [Boss Dragon Sprites](https://free-game-assets.itch.io/dragon-2d-game-character-sprite-sheet)
+* [Helpful tutorial for boss fight](https://www.youtube.com/watch?v=cXefXSD2SM0)
