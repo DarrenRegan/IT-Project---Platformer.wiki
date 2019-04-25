@@ -1,1 +1,1 @@
-eqwe
+[Idea's for Implementation](https://github.com/DarrenRegan/IT-Project---Platformer/wiki#ideas-for-implementation)
