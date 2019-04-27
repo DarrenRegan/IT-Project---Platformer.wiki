@@ -15,8 +15,8 @@ The purpose of this project is to create a 2D platformer in unity.
 * Main character based in a forest/jungle theme area. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s) | [2nd Example](https://corona-cdn.coronalabs.com/mp2/u10258/product-media/screenshots/pic5abfa4c2e7faf9_-x350_41090195.jpeg)
 
 ### Enemies
-* **Potential Bosses:** Different types of Large Birds, Wyvern, Pterodactyl etc
-* **Boss** [Hydra](https://assetstorev1-prd-cdn.unity3d.com/key-image/bcfc0932-2310-4334-9031-54f4390e41db.jpg) creature that grows heads as boss fight goes on creating more projectiles for player to dodge
+* **Potential Bosses:** Different types of Large Birds, Wyvern, Dragon, Pterodactyl etc
+* **Boss** [Dragon](https://assetstorev1-prd-cdn.unity3d.com/key-image/bcfc0932-2310-4334-9031-54f4390e41db.jpg) creature that grows heads as boss fight goes on creating more projectiles for player to dodge
 * **Common Enemies:** Small birds, Spiders, Wasps, Monkeys, Frogs
 * **Enemies Abilities:** Shoot projectiles (Fruit, Eggs, Nuts, Bee stingers)
 * **Enemies Drops:** Drop a currency for player upgrades
@@ -43,10 +43,15 @@ The purpose of this project is to create a 2D platformer in unity.
 ### Sprites
 * Create our own sprites using [Unity](https://docs.unity3d.com/Manual/SpriteCreator.html) and [Photoshop](https://design.tutsplus.com/tutorials/how-to-create-an-animated-pixel-art-sprite-in-adobe-photoshop--cms-20428)
 * Use free available sprites if needed [Example](https://assetstore.unity.com/packages/2d/textures-materials/2d-jungle-collection-free-120657)
-* **Sprites to create:** Player, Enemies, Background + Foreground, Tile-sets for puzzles
+* **Sprites to create:** Player, Enemies, Final Boss Background + Foreground, Tile-sets for puzzles
 * **Main Character:** Main Sprite should be a Cassowary, with a fairly large body with a recognizable head.
 * Animate Sprites in Unity using the animator + animation tool.
 * Animate Idle + Walk/Run + Jump with a animationController + playerIdle, playerWalk, playerJump animations
+
+## Playable Character (PC) Sprites
+* This is the only one set of sprites created from scratch for this project
+* Making a custom sprite sheet ended up taking up a lot of time so some shortcuts had to be taken to get the coding done
+* Had to create a walk/run, idle, and jump animation. Due to a lack of software, this was all done by hand in Adobe CS6
 
 ## A * Pathfinding
 * https://www.arongranberg.com/astar/docs/getstarted.php
@@ -78,23 +83,29 @@ The purpose of this project is to create a 2D platformer in unity.
 
 * Here you can see the path from A* is much better then the Greedy Search
 
-## TextMash Pro
-*
-*
-*
-*
+## TextMesh Pro
+* Used to create the text for the main menu
+* Has a lot more options in terms of styling and fonts over the standard Unity text editor
 
 ## Player + Enemy UI
-* Use Unity's UI options to create a image that i made into a health bar
-* Following that you can attach the image to a canvas and apply settings such as scale with canvas using a Rect Transform Option
-* Similar to the health bar i create a text element and attach it to the canvas for scaling
+* Use Unity's UI options to create an image that I made into a health bar
+* Following that, you can attach the image to a canvas and apply settings such as scale with canvas using a Rect Transform Option
+* Similar to the health bar, I create a text element and attach it to the canvas for scaling
 * Create a script called Status to control the canvas when enemy or player is hit
 * Edit enemy script to allow changes to current and max hp. Using Mathf.Clamp to with values 0, to maxHealth to prevent negative numbers for HP
 * Added more options to edit health in enemy script
 * Added HP bar to enemies that decreases in size when hit
-* Added a Header for HP Bar decrease to make it optional as some enemies won't need hp bars to decrease due to some being oneshot
+* Added a Header for HP Bar decrease to make it optional as some enemies won't need hp bars to decrease due to some being one-shot
+* Added three hearts to the top left of the screen to represent the player's health
+* Added script to change the sprite of the hearts when damage is taken or health is regained
 
-
+## Developing the Boss
+* Read up on and watched online tutorials to get an understanding of how boss battles are programmed
+* Found a ready-made sprite sheet for the dragon, linked down below in references
+* Used a classic game feature of having the boss go through three stages before being defeated
+* Made a controller with three different phases to represent these stages
+* All actions in each phase and the stage intro phases themselves needed their own coding along with animations
+* Added a big HP bar to the bottom of the screen that is linked to the boss' HP
  
 ## Development Process
 
@@ -122,4 +133,3 @@ The purpose of this project is to create a 2D platformer in unity.
 * [A* Pathfinding Starting Tutorial](https://www.arongranberg.com/astar/docs/getstarted.php)
 * [TextMash Pro Manual](https://docs.unity3d.com/Packages/com.unity.textmeshpro@1.3/manual/index.html)
 * [Boss Dragon Sprites](https://free-game-assets.itch.io/dragon-2d-game-character-sprite-sheet)
-* [Helpful tutorial for boss fight](https://www.youtube.com/watch?v=cXefXSD2SM0)
