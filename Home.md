@@ -126,8 +126,20 @@ The purpose of this project is to create a 2D platformer in unity.
 
 ### Sprint 3
 * Add Upgrade Stats + weapons
-* Add 2nd/3rd Level + Boss Room
+* Add Boss Room
 * Add additional features
+
+## Conclusions - Darren Regan
+*
+*
+*
+*
+
+## Conclusions - Darren Hallinan
+*
+*
+*
+*
 
 ## References
 * [A* Pathfinding Starting Tutorial](https://www.arongranberg.com/astar/docs/getstarted.php)
