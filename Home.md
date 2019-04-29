@@ -12,7 +12,7 @@ The purpose of this project is to create a 2D platformer in unity.
 
 ## Idea's for Implementation
 ### Theme
-* Main character based in a forest/jungle theme area. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s) | [2nd Example](https://corona-cdn.coronalabs.com/mp2/u10258/product-media/screenshots/pic5abfa4c2e7faf9_-x350_41090195.jpeg)
+* Main character based in a forest/jungle theme area or a generic castle which wood themed assets. [Example of a basic forest/jungle theme](https://youtu.be/ViKMkgr9mag?t=2m39s) | [2nd Example](https://corona-cdn.coronalabs.com/mp2/u10258/product-media/screenshots/pic5abfa4c2e7faf9_-x350_41090195.jpeg)
 
 ### Enemies
 * **Potential Bosses:** Different types of Large Birds, Wyvern, Dragon, Pterodactyl etc
