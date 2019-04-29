@@ -133,13 +133,7 @@ The purpose of this project is to create a 2D platformer in unity.
 * Underestimated the amount of time needed to polish a simple game
 * Understanding the importance of Art Assets, it was very difficult to find any good art assets so i ended up using generic or default assets
 * I achieved my goal which was to learn Unity
-*
 
-## Conclusions - Darren Hallinan
-*
-*
-*
-*
 
 ## References
 * [A* Pathfinding Starting Tutorial](https://www.arongranberg.com/astar/docs/getstarted.php)
